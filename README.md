@@ -33,7 +33,7 @@ public static class Sebastian {
   <img alt="github-snake" src="https://raw.githubusercontent.com/dfn-slxxp/dfn-slxxp/output/github-snake.svg" />
 </picture>
 
-<br><br>
+<br>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=dfn-slxxp&theme=tokyonight&border_radius=20&background=0D1117&stroke=30363D&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideNums=C9D1D9&currStreakNum=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
